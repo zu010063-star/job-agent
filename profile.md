@@ -1,11 +1,22 @@
-# My profile (sample: replace with your own)
+# My Profile
 
-This repo is public, so do not put your phone number, email or home address here.
+Name: Zakir Ullah
+City: Damghar
 
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
-- Languages: Urdu, English
+## Skills
+- C++
+- Networking basics
+- Database basics
+- ICT
+
+## Projects
+- Class assignments in C++
+
+## Experience
+- CS fresh student, no job experience yet
+
+## Looking for
+- Internship or entry-level job in IT / software
+
+## Languages
+- Pashto, Urdu, English (basic)
